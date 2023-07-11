@@ -18,7 +18,7 @@
 * Users can delete and update stories
 
 ## 4. Comments added to a story
-* Users will be able to comment on stories
+* Users will be able to comment on stories, editing and deleting them as they deem necessary
 
 ## 5. AWS to upload files relevant to story
 * Users will be able to add a relevant file to a Story
