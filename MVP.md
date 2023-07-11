@@ -17,7 +17,7 @@
 * Collaborators on a project can add stories, assigning length, description, any blockers
 * Users can delete and update stories
 
-## 4. Comments added to a story
+## 4. Comments 
 * Users will be able to comment on stories, editing and deleting them as they deem necessary
 
 ## 5. AWS to upload files relevant to story
@@ -26,5 +26,5 @@
 ## 6. Drag and Drop prioritization of stories
 * Ability to move around story position to indicate priority
 
-## 7. Users chat
-* Using websockets users can chat real time
+## 7. Users Chat
+* Using websockets users can chat in real time
