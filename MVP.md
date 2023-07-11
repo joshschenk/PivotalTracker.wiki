@@ -20,11 +20,11 @@
 ## 4. Comments 
 * Users will be able to comment on stories, editing and deleting them as they deem necessary
 
-## 5. AWS to upload files relevant to story
-* Users will be able to add a relevant file to a Story
+## 5. Users Chat
+* Using websockets users can chat in real time, with editing and deleting of messages.
 
 ## 6. Drag and Drop prioritization of stories
 * Ability to move around story position to indicate priority
 
-## 7. Users Chat
-* Using websockets users can chat in real time
+## 7. AWS to upload files relevant to story
+* Users will be able to add a relevant file to a Story
